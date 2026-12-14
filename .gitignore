@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Local settings and secrets
+.env
+
+# Downloaded audio (fetched by `make data`, checked against data/fleurs.lock.json)
+data/fleurs/
+
+# Run outputs (the committed summary lives in docs/results/)
+/out/
+/results/

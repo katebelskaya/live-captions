@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Live captions</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body data-theme="dark">
+  <header id="controls" aria-label="Caption settings">
+    <span id="status" role="status">Connecting…</span>
+    <span id="language" title="Spoken language">–</span>
+    <span class="spacer"></span>
+    <button id="smaller" type="button" aria-label="Smaller text" title="Smaller text (−)">A−</button>
+    <output id="size" aria-live="off">56 px</output>
+    <button id="bigger" type="button" aria-label="Larger text" title="Larger text (+)">A+</button>
+    <button id="theme" type="button" aria-pressed="false" title="Light or dark (T)">Light mode</button>
+    <button id="partials" type="button" aria-pressed="true" title="Show words that may still change (P)">Unconfirmed words: on</button>
+    <button id="hide" type="button" title="Hide these controls (H)">Hide controls</button>
+    <a href="/captions.srt" download>SRT</a>
+    <a href="/captions.vtt" download>VTT</a>
+    <a href="/transcript.txt" download>TXT</a>
+  </header>
+  <main id="stage">
+    <p id="notice" hidden>Captions paused, reconnecting…</p>
+    <div id="captions" class="captions" aria-hidden="true">
+      <p id="text"><span id="committed"></span> <span id="partial" class="partial"></span></p>
+    </div>
+    <div id="log" class="visually-hidden" role="log" aria-live="polite" aria-label="Transcript"></div>
+  </main>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

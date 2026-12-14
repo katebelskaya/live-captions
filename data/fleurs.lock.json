@@ -1,0 +1,289 @@
+{
+ "dataset": "google/fleurs",
+ "revision": "70bb2e84b976b7e960aa89f1c648e09c59f894dd",
+ "split": "test",
+ "license": "CC BY 4.0",
+ "selection": "archive order, new sentence id, at most 20 s, 20 per language",
+ "clips": [
+  {
+   "language": "en",
+   "file": "1003119935936341070.wav",
+   "sentence_id": 1904,
+   "sha256": "33aca50159ec2e3cbcc894eb26faa916d6badb1b49fb75994973561540a7f012",
+   "duration_s": 10.56
+  },
+  {
+   "language": "en",
+   "file": "10052240106321793346.wav",
+   "sentence_id": 1675,
+   "sha256": "7603cae3294309ef70d234180cefccc3b13865ee525262228a636069b9b62841",
+   "duration_s": 8.76
+  },
+  {
+   "language": "en",
+   "file": "10167324587744183095.wav",
+   "sentence_id": 1950,
+   "sha256": "260bdd1a15e1d35bcc5d91667516ca3bc659285e10f94872182715bcd7880398",
+   "duration_s": 11.46
+  },
+  {
+   "language": "en",
+   "file": "10197164397713068203.wav",
+   "sentence_id": 1728,
+   "sha256": "b174be7730f0aab6a26762130b66f2125392b50550645727bd057d8479fb6219",
+   "duration_s": 5.76
+  },
+  {
+   "language": "en",
+   "file": "10233995782544396174.wav",
+   "sentence_id": 1972,
+   "sha256": "bfa2f3fb72a05cbcb7c0000a460435f2d0eedca7c5cc90f01aacc89127df7f63",
+   "duration_s": 4.32
+  },
+  {
+   "language": "en",
+   "file": "10235738076911595987.wav",
+   "sentence_id": 1938,
+   "sha256": "3802ffc3e69c66e0d2e66652015bff0c6b1b8498bfb8670623eb4e34bc9e008d",
+   "duration_s": 11.42
+  },
+  {
+   "language": "en",
+   "file": "10323357556845456822.wav",
+   "sentence_id": 1876,
+   "sha256": "6b3081a29a5bb6fc6434e8525690edc26b23844841e119c916183f4ba1863372",
+   "duration_s": 10.8
+  },
+  {
+   "language": "en",
+   "file": "10335587906469246566.wav",
+   "sentence_id": 1914,
+   "sha256": "14c9f40d7087ed487823917a9bc1838a037d78d315a694f7ace632651c612a61",
+   "duration_s": 6.96
+  },
+  {
+   "language": "en",
+   "file": "10344335557154974057.wav",
+   "sentence_id": 1846,
+   "sha256": "8152d901627ad1bb88fee68b1f3adb706e33d2292bca02ef4d92465e2db4c84f",
+   "duration_s": 11.04
+  },
+  {
+   "language": "en",
+   "file": "1036771894648013441.wav",
+   "sentence_id": 1806,
+   "sha256": "9514bffb9e0bd3397f2cf90041eff51b87e68293335f7ff904515a19f8d416e3",
+   "duration_s": 9.9
+  },
+  {
+   "language": "en",
+   "file": "1038214857203833067.wav",
+   "sentence_id": 1776,
+   "sha256": "0471eb4c8306e143524c09a45c2b4137204ac2a19fc7ed896ed8391ac864347c",
+   "duration_s": 4.8
+  },
+  {
+   "language": "en",
+   "file": "10383288285905292158.wav",
+   "sentence_id": 1729,
+   "sha256": "76e349546fc73bf40326c0ac33d62b87ffe7b5455afd825f431494e2f7690a8c",
+   "duration_s": 11.28
+  },
+  {
+   "language": "en",
+   "file": "10405958125670257178.wav",
+   "sentence_id": 1855,
+   "sha256": "cd878b528dca67fdf3754d07a5d43c64dc3577e2105966ba529267d35dc5968b",
+   "duration_s": 10.92
+  },
+  {
+   "language": "en",
+   "file": "10411016628242228511.wav",
+   "sentence_id": 1919,
+   "sha256": "f93693f080704373d85c2761a4fe12c2a2a4a6ea721576c5c3bf4226dfefa44c",
+   "duration_s": 11.28
+  },
+  {
+   "language": "en",
+   "file": "1042003289011443756.wav",
+   "sentence_id": 1802,
+   "sha256": "80c74220cd80f918367c517e5ddff1ea9b2d366b7711b83a276a828564cfcc49",
+   "duration_s": 5.72
+  },
+  {
+   "language": "en",
+   "file": "1043394666292127188.wav",
+   "sentence_id": 1711,
+   "sha256": "8c5d2b4634bab071370c4d03aca8134cdc25dc256f7409fe872dc82803d3b4c7",
+   "duration_s": 15.56
+  },
+  {
+   "language": "en",
+   "file": "1045619486290403122.wav",
+   "sentence_id": 1685,
+   "sha256": "b32ac05d6df3e023930ff5687e27634e5ca78a44474437e634a794158654a4de",
+   "duration_s": 13.92
+  },
+  {
+   "language": "en",
+   "file": "1046653381869710616.wav",
+   "sentence_id": 1992,
+   "sha256": "32bafaf58802bef28cbde443d173e51c0afe7c58c8260cb0f5776e2c60a2a3a5",
+   "duration_s": 8.64
+  },
+  {
+   "language": "en",
+   "file": "10471564175308895403.wav",
+   "sentence_id": 2005,
+   "sha256": "5a56cbc0ec373f9873b762d79e8b6874c889ba07e2bd195c40098e84bd170f5e",
+   "duration_s": 5.36
+  },
+  {
+   "language": "en",
+   "file": "10481451226514948764.wav",
+   "sentence_id": 1982,
+   "sha256": "6ba50cd176389e65cafd4172d0f6b9849dd12ee2962ee3b0f224bbf55e4a2365",
+   "duration_s": 10.14
+  },
+  {
+   "language": "pl",
+   "file": "10003602174340488201.wav",
+   "sentence_id": 1829,
+   "sha256": "c63af76a5badf2dbce622732e6ca8b92a38591a7e2e8cc4e6ce6035aae299702",
+   "duration_s": 12.12
+  },
+  {
+   "language": "pl",
+   "file": "10013271501230525766.wav",
+   "sentence_id": 1912,
+   "sha256": "d345370cbd6e9a42242c6290fa067cdd95c97185dca655f11d9e1ce67511668e",
+   "duration_s": 7.68
+  },
+  {
+   "language": "pl",
+   "file": "10047713455444904767.wav",
+   "sentence_id": 1860,
+   "sha256": "7b28cd1061e361a43b22a743413436577c09ccf628f56354a357fc20d79c5947",
+   "duration_s": 6.6
+  },
+  {
+   "language": "pl",
+   "file": "1005842427933298975.wav",
+   "sentence_id": 1694,
+   "sha256": "1c417ddc5ed715af813c710ef2454abcb2dcfccf1285d82d6634e8d47d8a9a4a",
+   "duration_s": 7.68
+  },
+  {
+   "language": "pl",
+   "file": "10106656566031527912.wav",
+   "sentence_id": 1692,
+   "sha256": "3a6f4a91f960862ad35cd5169f52db34a9d394f7c245b82d422e1eee6b48e4ff",
+   "duration_s": 7.26
+  },
+  {
+   "language": "pl",
+   "file": "10111380715278909641.wav",
+   "sentence_id": 1961,
+   "sha256": "489786320bb806c0a14b84dddd8fc29dce75bd6f2c4e8605c88ffa836b1d5788",
+   "duration_s": 15.96
+  },
+  {
+   "language": "pl",
+   "file": "10121623061191828121.wav",
+   "sentence_id": 1742,
+   "sha256": "841cb8016c3da26b1ad572bd2e6cdb121a4812d46825b3be3fa2566f9de1aeb2",
+   "duration_s": 7.5
+  },
+  {
+   "language": "pl",
+   "file": "10128140258686156236.wav",
+   "sentence_id": 1734,
+   "sha256": "5bf405b14d34945e09838bdb3e7d95b936b5139921c9277407160d0cbd6e88d1",
+   "duration_s": 7.2
+  },
+  {
+   "language": "pl",
+   "file": "10166331184477401711.wav",
+   "sentence_id": 1981,
+   "sha256": "ec10a5e26a90a19ff82e0a20665d13302a83ab24e59ef526d7736e32203be9c7",
+   "duration_s": 9.24
+  },
+  {
+   "language": "pl",
+   "file": "10221011798711138812.wav",
+   "sentence_id": 1881,
+   "sha256": "07797faf3bd4eddd96202b4ce108d2c41f486af75bedc4718470b53741c9d9c9",
+   "duration_s": 8.28
+  },
+  {
+   "language": "pl",
+   "file": "10253277489236542287.wav",
+   "sentence_id": 1793,
+   "sha256": "46060260dfd06f6fb7b532bcad277e8ec9b7d51df28008ea4b9c846b51b8de7a",
+   "duration_s": 11.76
+  },
+  {
+   "language": "pl",
+   "file": "10265739980183288112.wav",
+   "sentence_id": 1947,
+   "sha256": "ed790e9cbb2dd5b5703e49810585bfa9274f34b6f726e5a2c68106c34977c115",
+   "duration_s": 7.08
+  },
+  {
+   "language": "pl",
+   "file": "10272446192914218891.wav",
+   "sentence_id": 1986,
+   "sha256": "5237eb00009e394a3a57e353f0d760108bc6c0f9f71b30ec73a1d8134316f0bb",
+   "duration_s": 11.04
+  },
+  {
+   "language": "pl",
+   "file": "10290881139322280989.wav",
+   "sentence_id": 1978,
+   "sha256": "46062de57fc24a9c12ccd23a625288a1f360564e7fb3f80b81c9d2f2b107a83c",
+   "duration_s": 5.94
+  },
+  {
+   "language": "pl",
+   "file": "10367448033604855133.wav",
+   "sentence_id": 2003,
+   "sha256": "767a82ee7053bd527b555507255b54b61e749e837610613c6d46640684562c00",
+   "duration_s": 6.12
+  },
+  {
+   "language": "pl",
+   "file": "10375486148133876372.wav",
+   "sentence_id": 1926,
+   "sha256": "b3f3c8b2c1fc31e01efc1c5ee64e39928f696cf77b5a6253c6844a43432535cf",
+   "duration_s": 7.14
+  },
+  {
+   "language": "pl",
+   "file": "10382354866123125555.wav",
+   "sentence_id": 1880,
+   "sha256": "01c6a4cf10ef07358593da3f97afc83b4bd5e3ebcfcc6577df13dcb9bd91201e",
+   "duration_s": 5.88
+  },
+  {
+   "language": "pl",
+   "file": "10386602351902756285.wav",
+   "sentence_id": 1951,
+   "sha256": "66c65ed26ecfde21381cecd870a3e0c11e5fba166b2aa6cbf53cb3d7dbd7e4bc",
+   "duration_s": 15.48
+  },
+  {
+   "language": "pl",
+   "file": "10430896770348053746.wav",
+   "sentence_id": 1931,
+   "sha256": "5e5a2665ebb8a504d8aeafc978968b96f365d3d80b5df5d6777065296c7203d6",
+   "duration_s": 14.04
+  },
+  {
+   "language": "pl",
+   "file": "10458072668248812165.wav",
+   "sentence_id": 1686,
+   "sha256": "e5607542afc425091e015a982f691f13df77a1d05036c3fc00e0c2735e284619",
+   "duration_s": 13.8
+  }
+ ]
+}

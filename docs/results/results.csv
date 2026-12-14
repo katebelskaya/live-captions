@@ -1,0 +1,9 @@
+mode,model,stream,language,variant,clips,audio_s,words,wer,offline_wer,cer,partial_p50,partial_p95,final_p50,final_p95,rewrites_per_100,rtf,language_accuracy,utterances
+real,tiny,en,en,default,20,207.6,451,0.1545,0.1659,0.0708,0.7291,1.8114,1.7742,3.527,44.3459,0.267,,21
+real,tiny,en,en,prompt 200 chars,20,207.6,425,0.2227,0.1659,0.1269,0.7725,2.4995,1.7964,3.8359,55.7647,0.2836,,21
+real,tiny,pl,pl,default,20,206.8,358,0.5969,0.5569,0.1875,1.0689,4.294,2.3331,5.1273,159.2179,0.3106,,22
+real,tiny,mixed,auto,default,20,199.5,421,0.416,0.3876,0.1691,0.9636,4.3759,1.9237,5.3345,121.8527,0.3352,0.9545,22
+real,base,en,en,default,20,207.6,444,0.1205,0.1182,0.0545,1.0247,1.815,2.0635,3.3124,36.036,0.4087,,21
+real,base,pl,pl,default,20,206.8,368,0.4738,0.3877,0.1393,1.3451,3.5295,2.4678,4.645,94.5652,0.4802,,22
+real,base,mixed,auto,default,20,199.5,410,0.2997,0.2455,0.1107,1.2619,3.7634,2.2814,5.1605,78.7805,0.5595,1.0,22
+oracle,scripted,synthetic demo,auto,default,4,19.98,30,0.0,,0.0,0.44,0.8675,1.365,1.8675,20.0,0.0001,1.0,4
